@@ -1,0 +1,15 @@
+2026-04-16 18:22:34,862 [INFO] Ray initialized: True
+2026-04-16 18:22:34,863 [INFO] Resources: {'object_store_memory': 4204188057.0, 'node:__internal_head__': 1.0, 'accelerator_type:G': 1.0, 'CPU': 8.0, 'GPU': 1.0, 'node:127.0.0.1': 1.0, 'memory': 9809772135.0}
+2026-04-16 18:23:08,685 [INFO] Ray initialized: True
+2026-04-16 18:23:08,686 [INFO] Resources: {'memory': 9660846900.0, 'GPU': 1.0, 'node:127.0.0.1': 1.0, 'accelerator_type:G': 1.0, 'CPU': 8.0, 'node:__internal_head__': 1.0, 'object_store_memory': 4140362956.0}
+2026-04-16 18:23:08,725 [INFO] Discovered 13 parquet files (13 new)
+2026-04-16 18:23:08,726 [INFO] DB ready. pending=13, completed=0, failed=0
+2026-04-16 18:23:31,348 [INFO] Ray initialized: True
+2026-04-16 18:23:31,349 [INFO] Resources: {'GPU': 1.0, 'object_store_memory': 4257530265.0, 'node:__internal_head__': 1.0, 'node:127.0.0.1': 1.0, 'memory': 9934237287.0, 'CPU': 4.0, 'accelerator_type:G': 1.0}
+2026-04-16 18:23:31,385 [INFO] Discovered 13 parquet files (0 new)
+2026-04-16 18:23:31,385 [INFO] Workers: 4. Tasks: pending=13, completed=0, failed=0
+2026-04-16 18:23:31,386 [INFO] Starting 4 Ray workers...
+2026-04-16 18:23:39,675 [INFO] All done in 8.3s. Tasks: completed=13, failed=0, pending=0. Total processed=13
+2026-04-16 18:23:39,676 [INFO] Done in 8.3s. completed=13, failed=0, pending=0
+2026-04-16 18:24:01,645 [INFO] Ray initialized: True
+2026-04-16 18:24:01,646 [INFO] Resources: {'CPU': 8.0, 'node:__internal_head__': 1.0, 'GPU': 1.0, 'memory': 9774210253.0, 'node:127.0.0.1': 1.0, 'accelerator_type:G': 1.0, 'object_store_memory': 4188947251.0}

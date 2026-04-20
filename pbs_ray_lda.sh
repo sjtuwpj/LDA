@@ -28,11 +28,11 @@
 
 set -euo pipefail
 
-
+rclone copy umn:/csom_wan01680_research/cc_track_fulltext/url_snapshots/snapshot=2017-22 /scratch.network/wan01680
 
 
 # ── SMB Paths (the real production paths — not Linux mount points) ─────────────
-SMB_BASE="smb://ad.umn.edu/umn/CSOM/Research/csom_wan01680_research/cc_track_fulltext"
+SMB_BASE="/scratch.network/wan01680"
 LDA_DATA_DIR="${SMB_BASE}/url_snapshots"
 LDA_RESULTS_DIR="${SMB_BASE}/LDA_results"
 

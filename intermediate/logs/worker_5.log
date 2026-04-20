@@ -1,0 +1,9 @@
+2026-04-16 15:06:31,445 [INFO] Worker 5 started (pid=35860)
+2026-04-16 15:06:31,452 [INFO] Worker 5 claimed task 5: T:\cc_data\url_snapshots\snapshot=2013-15\0003_head.parquet
+2026-04-16 15:06:31,452 [INFO] Processing: T:\cc_data\url_snapshots\snapshot=2013-15\0003_head.parquet
+2026-04-16 15:06:33,618 [INFO]   Done: 2139 docs, 2.2s
+2026-04-16 15:06:33,819 [INFO] Worker 5 claimed task 12: T:\cc_data\url_snapshots\snapshot=2013-15\0010_head.parquet
+2026-04-16 15:06:33,819 [INFO] Processing: T:\cc_data\url_snapshots\snapshot=2013-15\0010_head.parquet
+2026-04-16 15:06:35,867 [INFO]   Done: 2074 docs, 2.0s
+2026-04-16 15:06:36,054 [INFO] Worker 5: no more tasks, exiting
+2026-04-16 15:06:36,054 [INFO] Worker 5 done, processed 2 tasks

@@ -1,0 +1,6 @@
+2026-04-16 15:06:31,757 [INFO] Worker 6 started (pid=45872)
+2026-04-16 15:06:31,765 [INFO] Worker 6 claimed task 6: T:\cc_data\url_snapshots\snapshot=2013-15\0004_head.parquet
+2026-04-16 15:06:31,765 [INFO] Processing: T:\cc_data\url_snapshots\snapshot=2013-15\0004_head.parquet
+2026-04-16 15:06:33,783 [INFO]   Done: 2106 docs, 2.0s
+2026-04-16 15:06:33,888 [INFO] Worker 6: no more tasks, exiting
+2026-04-16 15:06:33,888 [INFO] Worker 6 done, processed 1 tasks
